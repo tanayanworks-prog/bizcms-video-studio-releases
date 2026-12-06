@@ -36,3 +36,9 @@ BIZCMS 動画工房の新しいバージョン（exe と latest.yml）を Releas
 ## 消し方
 - Windows の設定 ▶ アプリ ▶ インストールされているアプリ ▶ 「BIZCMS 動画工房」の「…」▶ アンインストール
 - 設定（`%APPDATA%\BIZCMS 動画工房\settings.json`）と、資格情報マネージャーにしまった APIキーは残ります。要らなければ、設定の各カードの「しまった鍵を消す」を先に押してから消してください
+
+# 使っているソフトウェア（FFmpeg）
+BIZCMS 動画工房は、動画のビルドに FFmpeg（https://ffmpeg.org ）を使っています。FFmpeg は LGPL バージョン3 で配られています。BIZCMS 動画工房の作者が作ったものではありません。同梱の FFmpeg は、変えずにそのまま入れています。
+- 使用許諾の本文・ビルドの設定・ソース：アプリの設定 ▶「このアプリについて」▶「FFmpeg のフォルダを開く」
+- 同じ版のソース：各リリースの `FFmpeg-<コミット>.tar.gz`（0.6.0 は `FFmpeg-8524289d26289716f667e3386378a02c69272332.tar.gz`）
+- 利用規約（第15条）：https://tanayanworks.com/terms
